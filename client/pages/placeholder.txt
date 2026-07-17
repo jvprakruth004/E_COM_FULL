@@ -1,0 +1,3 @@
+This project uses a single-page (hash-router) frontend.
+Pages are rendered dynamically from client/js/app.js.
+

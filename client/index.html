@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ecommerce Store</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="glass nav" id="nav">
+      <div class="brand" data-route="home">
+        <div class="logo">◆</div>
+        <div>
+          <div class="brand-title">Ecommerce</div>
+          <div class="brand-sub">JWT • Cart • Orders</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <button class="nav-link" data-route="home">Home</button>
+        <button class="nav-link" data-route="products">Products</button>
+        <button class="nav-link" data-route="cart">Cart</button>
+        <button class="nav-link" data-route="dashboard">Dashboard</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost" id="authBtn" data-route="login">Login</button>
+        <button class="btn btn-ghost" id="logoutBtn" style="display:none">Logout</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="toastHost" class="toast-host" aria-live="polite" aria-relevant="additions"></div>
+
+      <!-- Views injected by router -->
+      <section id="view" class="view"></section>
+    </main>
+
+    <footer class="glass footer">
+      <div>© <span id="year"></span> Ecommerce Store</div>
+      <div class="muted">Built with Vanilla JS • Glassmorphism UI</div>
+    </footer>
+
+    <div id="spinner" class="spinner" aria-hidden="true">
+      <div class="spinner-inner"></div>
+    </div>
+
+    <div id="overlay" class="overlay" style="display:none"></div>
+  </div>
+
+  <script src="/js/app.js" type="module"></script>
+</body>
+</html>
+
